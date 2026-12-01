@@ -1,7 +1,7 @@
 [
   {
     "urlref": "/doc/implementatiemodel/magda/wegenvignetregistratie",
-    "seealso": "/doc/implementatiemodel/magda/wegenvignetregistratie/v0.1.0",
+    "seealso": "/doc/implementatiemodel/magda/wegenvignetregistratie/v0.2.0",
     "type": "ap",
     "dummy": "077"
   },
@@ -25,14 +25,36 @@
     "dummy": "077"
   },
   {
+    "urlref": "/doc/implementatiemodel/magda/wegenvignetregistratie/v0.2.0",
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-wegenvignetregistratie/",
+    "branchtag": "v0.2.0",
+    "name": "wegenvignetregistratie",
+    "filename": "config/wegenvignetregistratie-im.json",
+    "eaconverter": {
+      "parameters": "--addConceptAttributes true"
+    },
+    "contextgenerator": {
+      "parameters": "--scopedContext true --enablePolymorphism false"
+    },
+    "swaggergenerator": {
+      "parameters": "--title 'MAGDA Wegenvignetregistratie REST' --description 'OSLO-conforme REST API voor informatie over wegenvignetregistratie' --versionSwagger 3.1.0 --versionAPI 0.2.0 --language nl --outputFormat application/json application/yaml"
+    },
+    "bundle": true,
+    "bundleDirectory": "/resources/OSLO-wegenvignetregistratie-IM/artefacts",
+    "bundleExternalOntologies": false,
+    "navigation": {
+    },
+    "dummy": "077"
+  },
+  {
     "urlref": "/ns/magda/wegenvignetregistratie",
-    "seealso": "/doc/vocabularium/magda/wegenvignetregistratie/v0.1.0",
+    "seealso": "/doc/vocabularium/magda/wegenvignetregistratie/v0.2.0",
     "type": "voc",
     "dummy": "077"
   },
   {
     "urlref": "/doc/vocabularium/magda/wegenvignetregistratie",
-    "seealso": "/doc/vocabularium/magda/wegenvignetregistratie/v0.1.0",
+    "seealso": "/doc/vocabularium/magda/wegenvignetregistratie/v0.2.0",
     "type": "voc",
     "dummy": "077"
   },
@@ -40,6 +62,17 @@
     "urlref": "/doc/vocabularium/magda/wegenvignetregistratie/v0.1.0",
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-wegenvignetregistratie/",
     "branchtag": "v0.1.0",
+    "name": "wegenvignetregistratie",
+    "prefix": "magda",
+    "filename": "config/wegenvignetregistratie-im-voc.json",
+    "navigation": {
+    },
+    "dummy": "077"
+  },
+  {
+    "urlref": "/doc/vocabularium/magda/wegenvignetregistratie/v0.2.0",
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-wegenvignetregistratie/",
+    "branchtag": "v0.2.0",
     "name": "wegenvignetregistratie",
     "prefix": "magda",
     "filename": "config/wegenvignetregistratie-im-voc.json",
