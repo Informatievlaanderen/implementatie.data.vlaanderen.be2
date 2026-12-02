@@ -3,7 +3,7 @@
     "urlref": "/doc/implementatiemodel/magda/wegenvignetregistratie",
     "seealso": "/doc/implementatiemodel/magda/wegenvignetregistratie/v0.2.0",
     "type": "ap",
-    "dummy": "077"
+    "dummy": "079"
   },
   {
     "urlref": "/doc/implementatiemodel/magda/wegenvignetregistratie/v0.1.0",
@@ -44,7 +44,7 @@
     "bundleExternalOntologies": false,
     "navigation": {
     },
-    "dummy": "078"
+    "dummy": "079"
   },
   {
     "urlref": "/ns/magda/wegenvignetregistratie",
