@@ -44,7 +44,7 @@
     "bundleExternalOntologies": false,
     "navigation": {
     },
-    "dummy": "077"
+    "dummy": "078"
   },
   {
     "urlref": "/ns/magda/wegenvignetregistratie",
@@ -78,6 +78,6 @@
     "filename": "config/wegenvignetregistratie-im-voc.json",
     "navigation": {
     },
-    "dummy": "077"
+    "dummy": "078"
   }
 ]
