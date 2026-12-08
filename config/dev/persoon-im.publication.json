@@ -29,7 +29,7 @@
   },
   {
     "urlref": "/doc/implementatiemodel/magda/persoon",
-    "seealso": "/doc/implementatiemodel/magda/persoon/v0.4.4",
+    "seealso": "/doc/implementatiemodel/magda/persoon/v0.4.0",
     "type": "ap",
     "dummy": "175",
     "disabled": false
@@ -221,7 +221,7 @@
   },
   {
     "urlref": "/ns/magda/persoon",
-    "seealso": "/ns/magda/persoon/v0.4.0",
+    "seealso": "/doc/vocabularium/magda/persoon/v0.4.0",
     "type": "voc",
     "dummy": "175",
     "disabled": false
