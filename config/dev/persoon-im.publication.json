@@ -35,21 +35,6 @@
     "disabled": false
   },
   {
-    "urlref": "/doc/implementatiemodel/magda/persoon/v0.0.1",
-    "repository": "https://github.com/Informatievlaanderen/OSLOthema-persoon",
-    "branchtag": "v0.0.1",
-    "name": "persoon-IM",
-    "filename": "config/persoon-im.json",
-    "contextgenerator": {
-      "parameters": "--scopedContext true --enablePolymorphism false"
-    },
-    "navigation": {
-      "next": "/doc/implementatiemodel/magda/persoon/v0.0.2"
-    },
-    "dummy": "175",
-    "disabled": false
-  },
-  {
     "urlref": "/doc/implementatiemodel/magda/persoon/v0.0.2",
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-persoon",
     "branchtag": "v0.0.2",
@@ -59,7 +44,6 @@
       "parameters": "--scopedContext true --enablePolymorphism false"
     },
     "navigation": {
-      "prev": "/doc/implementatiemodel/magda/persoon/v0.0.1",
       "next": "/doc/implementatiemodel/magda/persoon/v0.0.3"
     },
     "dummy": "175",
@@ -250,25 +234,6 @@
     "disabled": false
   },
   {
-    "urlref": "/ns/magda/persoon/v0.0.1",
-    "seealso": "/doc/vocabularium/magda/persoon/v0.0.1",
-    "type": "voc",
-    "dummy": "175",
-    "disabled": false
-  },
-  {
-    "urlref": "/doc/vocabularium/magda/persoon/v0.0.1",
-    "repository": "https://github.com/Informatievlaanderen/OSLOthema-persoon/",
-    "branchtag": "v0.0.1",
-    "name": "persoon-IMVOC",
-    "filename": "config/persoon-magda-im.json",
-    "navigation": {
-      "next": "/doc/vocabularium/magda/persoon/v0.0.2"
-    },
-    "dummy": "175",
-    "disabled": false
-  },
-  {
     "urlref": "/ns/magda/persoon/v0.0.2",
     "seealso": "/doc/vocabularium/magda/persoon/v0.0.2",
     "type": "voc",
@@ -283,7 +248,6 @@
     "name": "persoon",
     "filename": "config/persoon-magda-voc.json",
     "navigation": {
-      "prev": "/doc/vocabularium/magda/persoon/v0.0.1",
       "next": "/doc/vocabularium/magda/persoon/v0.0.3"
     },
     "dummy": "175",
