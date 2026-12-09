@@ -25,7 +25,7 @@
     "bundleExternalOntologies": false,
     "navigation": {
     },
-    "dummy": "001"
+    "dummy": "002"
   },
   {
     "urlref": "/ns/magda/voertuigkenmerken",
@@ -48,6 +48,6 @@
     "filename": "config/voertuigkenmerken-im-voc.json",
     "navigation": {
     },
-    "dummy": "001"
+    "dummy": "002"
   }
 ]
