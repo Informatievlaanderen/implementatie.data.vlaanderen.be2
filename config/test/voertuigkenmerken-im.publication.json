@@ -1,0 +1,53 @@
+[
+  {
+    "urlref": "/doc/implementatiemodel/magda/voertuigkenmerken",
+    "seealso": "/doc/implementatiemodel/magda/voertuigkenmerken/v0.2.0",
+    "type": "ap",
+    "dummy": "001"
+  },
+  {
+    "urlref": "/doc/implementatiemodel/magda/voertuigkenmerken/v0.2.0",
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-wegenvignetregistratie/",
+    "branchtag": "voertuigkenmerken-v0.2.0",
+    "name": "voertuigkenmerken",
+    "filename": "config/voertuigkenmerken-im.json",
+    "eaconverter": {
+      "parameters": "--addConceptAttributes true"
+    },
+    "contextgenerator": {
+      "parameters": "--scopedContext true --enablePolymorphism false"
+    },
+    "swaggergenerator": {
+      "parameters": "--title 'MAGDA VoertuigKenmerken REST' --description 'OSLO-conforme REST API voor het opvragen van de kenmerken van een geregistreerd voertuig.' --versionSwagger 3.1.0 --versionAPI 0.2.0 --language nl --disableLinks --outputFormat application/json application/yaml"
+    },
+    "bundle": true,
+    "bundleDirectory": "/resources/OSLO-voertuigkenmerken-IM/artefacts",
+    "bundleExternalOntologies": false,
+    "navigation": {
+    },
+    "dummy": "001"
+  },
+  {
+    "urlref": "/ns/magda/voertuigkenmerken",
+    "seealso": "/doc/vocabularium/magda/voertuigkenmerken/v0.2.0",
+    "type": "voc",
+    "dummy": "001"
+  },
+  {
+    "urlref": "/doc/vocabularium/magda/voertuigkenmerken",
+    "seealso": "/doc/vocabularium/magda/voertuigkenmerken/v0.2.0",
+    "type": "voc",
+    "dummy": "001"
+  },
+  {
+    "urlref": "/doc/vocabularium/magda/voertuigkenmerken/v0.2.0",
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-wegenvignetregistratie/",
+    "branchtag": "voertuigkenmerken-v0.2.0",
+    "name": "voertuigkenmerken",
+    "prefix": "magda",
+    "filename": "config/voertuigkenmerken-im-voc.json",
+    "navigation": {
+    },
+    "dummy": "001"
+  }
+]
