@@ -1,0 +1,25 @@
+[
+  {
+    "urlref": "/doc/implementatiemodel/cloudeventsld",
+    "seealso": "/doc/implementatiemodel/cloudeventsld/v0.1.0",
+    "type": "ap",
+    "dummy": "018",
+    "disabled": false
+  },
+  {
+    "urlref": "/doc/implementatiemodel/cloudeventsld/v0.1.0",
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-basisregisters-changefeeds/",
+    "branchtag": "v0.1.0",
+    "name": "cloudeventsld",
+    "filename": "config/cloudeventsld-im.json",
+    "contextgenerator": {
+      "parameters": "--scopedContext true --enablePolymorphism false"
+    },
+    "navigation": {
+    },
+    "bundle": false,
+    "bundleDirectory": "/resources/OSLO-CloudEventsLD-IM/artefacts",
+    "dummy": "018",
+    "disabled": false
+  }
+]
