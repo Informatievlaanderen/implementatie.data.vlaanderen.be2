@@ -11,6 +11,7 @@
       <meta name="msapplication-square310x310logo" content="https://data.vlaanderen.be/assets/favicon/icons/tile-large.png"/>
       <meta name="msapplication-TileColor" content="#FFE615"/>
       <link rel="stylesheet" href="https://data.vlaanderen.be/assets/css/index.css"/>
+      <link rel="stylesheet" href="https://data.vlaanderen.be/assets/css/vlaanderen-ui.css"/>
       <link rel="icon" sizes="192x192" href="https://data.vlaanderen.be/assets/favicon/icons/icon-highres-precomposed.png"/>
       <link rel="apple-touch-icon" href="https://data.vlaanderen.be/assets/favicon/icons/apple-touch-icon.png"/>
       <link
@@ -294,9 +295,34 @@
                            </div>
                            <div class="vl-region vl-region--no-space-top">
                               {% block images %}
-                                 <a href="{{ data.metadata.documentroot }}/html/overview.jpg" target="_blank">
-                                    <img src="{{ data.metadata.documentroot }}/html/overview.jpg"/>
-                                 </a>
+                                 {% set overviewCount = data.metadata.overviewImageCount | default(1) %}
+                                 {% if overviewCount == 1 %}
+                                    <img src="{{ data.metadata.documentroot }}/html/overview.jpg" alt="Overzicht" style="max-width:100%;height:auto"/>
+                                 {% else %}
+                                    <div id="overview-slider" style="text-align:center">
+                                       {% for i in range(1, overviewCount + 1) %}
+                                       <img src="{{ data.metadata.documentroot }}/html/overview{% if i > 1 %}_{{ i }}{% endif %}.jpg" alt="Overzicht {{ i }}" style="max-width:100%;height:auto;{% if i > 1 %}display:none{% endif %}" class="overview-img"/>
+                                       {% endfor %}
+                                       <div style="margin-top:.5rem">
+                                          <button type="button" id="os-prev" class="vl-button vl-button--icon vl-button--naked-action" style="cursor:pointer">
+                                             <span class="vl-icon vl-vi vl-vi-nav-left vl-button__icon" aria-hidden="true"></span>
+                                          </button>
+                                          <span id="os-counter" style="margin:0 1rem">1 / {{ overviewCount }}</span>
+                                          <button type="button" id="os-next" class="vl-button vl-button--icon vl-button--naked-action" style="cursor:pointer">
+                                             <span class="vl-icon vl-vi vl-vi-nav-right vl-button__icon" aria-hidden="true"></span>
+                                          </button>
+                                       </div>
+                                    </div>
+                                    <script>
+                                       (function(){
+                                          var imgs = document.querySelectorAll('.overview-img');
+                                          var total = imgs.length;
+                                          var cur = 0;
+                                          document.getElementById('os-prev').onclick = function(){ if(cur>0){ imgs[cur].style.display='none'; cur--; imgs[cur].style.display=''; document.getElementById('os-counter').textContent=(cur+1)+' / '+total; }};
+                                          document.getElementById('os-next').onclick = function(){ if(cur<total-1){ imgs[cur].style.display='none'; cur++; imgs[cur].style.display=''; document.getElementById('os-counter').textContent=(cur+1)+' / '+total; }};
+                                       })();
+                                    </script>
+                                 {% endif %}
                               {% endblock %}
                            </div>
                            <div class="vl-region vl-region--no-space-top">
@@ -763,12 +789,13 @@
                font-style: italic;
             }
             img {
-               width: 100%;
+               width: auto;
+               max-width: 100%;
             }
             .vl-tooltip {
                max-width: 128rem;
             }
-         </style>
+            </style>
          <script src="https://data.vlaanderen.be/assets/dist/core.js"></script>
          <script src="https://data.vlaanderen.be/assets/dist/tooltip.js"></script>
       </body>
