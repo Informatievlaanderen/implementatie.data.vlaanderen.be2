@@ -1,14 +1,14 @@
 [
   {
     "urlref": "/doc/implementatiemodel/grar/perceel",
-    "seealso": "/doc/implementatiemodel/grar/perceel/v0.0.2",
+    "seealso": "/doc/implementatiemodel/grar/perceel/v1.0.0",
     "dummy": "18",
     "disabled": false
   },
   {
     "urlref": "/ns/grar/perceel",
     "prefix": "grar",
-    "seealso": "/doc/vocabularium/grar/perceel/v0.0.2",
+    "seealso": "/doc/vocabularium/grar/perceel/v1.0.0",
     "type": "voc",
     "dummy": "18",
     "disabled": false
@@ -16,16 +16,16 @@
   {
     "urlref": "/doc/vocabularium/grar/perceel",
     "prefix": "grar",
-    "seealso": "/doc/vocabularium/grar/perceel/v0.0.2",
+    "seealso": "/doc/vocabularium/grar/perceel/v1.0.0",
     "type": "voc",
     "dummy": "18",
     "disabled": false
   },
   
   {
-    "urlref": "/doc/implementatiemodel/grar/perceel/v0.0.2",
+    "urlref": "/doc/implementatiemodel/grar/perceel/v1.0.0",
     "repository": "https://github.com/informatievlaanderen/OSLOthema-perceel",
-    "branchtag": "master",
+    "branchtag": "GRARV3APIs",
     "name": "perceel-im",
     "filename": "config/perceel-grar-im.json",
     "swaggergenerator": {
@@ -48,9 +48,9 @@
   
 
   {
-    "urlref": "/doc/vocabularium/grar/perceel/v0.0.2",
+    "urlref": "/doc/vocabularium/grar/perceel/v1.0.0",
     "repository": "https://github.com/informatievlaanderen/OSLOthema-perceel",
-    "branchtag": "master",
+    "branchtag": "GRARV3APIs",
     "name": "perceel-im-voc",
     "filename": "config/perceel-grar-im.json",
     "navigation": {

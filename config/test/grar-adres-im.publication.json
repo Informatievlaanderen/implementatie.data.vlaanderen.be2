@@ -1,14 +1,14 @@
 [
   {
     "urlref": "/doc/implementatiemodel/grar/adres",
-    "seealso": "/doc/implementatiemodel/grar/adres/v0.0.2",
+    "seealso": "/doc/implementatiemodel/grar/adres/v1.0.0",
     "dummy": "12",
     "disabled": false
   },
   {
-    "urlref": "/doc/implementatiemodel/grar/adres/v0.0.2",
+    "urlref": "/doc/implementatiemodel/grar/adres/v1.0.0",
     "repository": "https://github.com/informatievlaanderen/oslothema-gebouwEnAdres",
-    "branchtag": "master",
+    "branchtag": "GRARV3APIs",
     "name": "adres-im",
     "filename": "config/adres-grar-im.json",
     "swaggergenerator": {
@@ -31,7 +31,7 @@
   {
     "urlref": "/ns/grar/adres",
     "prefix": "grar",
-    "seealso": "/doc/vocabularium/grar/adres/v0.0.2",
+    "seealso": "/doc/vocabularium/grar/adres/v1.0.0",
     "type": "voc",
     "dummy": "12",
     "disabled": false
@@ -39,16 +39,16 @@
   {
     "urlref": "/doc/vocabularium/grar/adres",
     "prefix": "grar",
-    "seealso": "/doc/vocabularium/grar/adres/v0.0.2",
+    "seealso": "/doc/vocabularium/grar/adres/v1.0.0",
     "type": "voc",
     "dummy": "12",
     "disabled": false
   },
 
   {
-    "urlref": "/doc/vocabularium/grar/adres/v0.0.2",
+    "urlref": "/doc/vocabularium/grar/adres/v1.0.0",
     "repository": "https://github.com/informatievlaanderen/oslothema-gebouwEnAdres",
-    "branchtag": "master",
+    "branchtag": "GRARV3APIs",
     "name": "adres-im-voc",
     "filename": "config/adres-grar-im.json",
     "navigation": {
@@ -75,7 +75,7 @@
       "parameters": "--scopedContext true --enablePolymorphism false"
     },
     "navigation": {
-      "next":"doc/implementatiemodel/grar/adres/v0.0.2"
+      "next":"doc/implementatiemodel/grar/adres/v1.0.0"
     },
     "bundle": false,
     "bundleDirectory": "/resources/OSLO-Adres-GRAR-IM/artefacts",
@@ -90,7 +90,7 @@
     "name": "adres-im-voc",
     "filename": "config/adres-grar-im.json",
     "navigation": {
-      "next":"/doc/vocabularium/grar/adres/v0.0.2"
+      "next":"/doc/vocabularium/grar/adres/v1.0.0"
     },
     "dummy": "36",
     "disabled": false
