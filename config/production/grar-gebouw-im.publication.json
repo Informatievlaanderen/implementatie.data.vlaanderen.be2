@@ -2,7 +2,7 @@
   {
     "urlref": "/doc/implementatiemodel/grar/gebouw",
     "seealso": "/doc/implementatiemodel/grar/gebouw/v1.0.0",
-    "dummy": "15",
+    "dummy": "16",
     "disabled": false
   },
   {
@@ -10,7 +10,7 @@
     "prefix": "grar",
     "seealso": "/doc/vocabularium/grar/gebouw/v1.0.0",
     "type": "voc",
-    "dummy": "15",
+    "dummy": "16",
     "disabled": false
   },
   {
@@ -18,7 +18,7 @@
     "prefix": "grar",
     "seealso": "/doc/vocabularium/grar/gebouw/v1.0.0",
     "type": "voc",
-    "dummy": "15",
+    "dummy": "16",
     "disabled": false
   },
 {
@@ -37,7 +37,7 @@
     },
     "bundle": false,
     "bundleDirectory": "/resources/OSLO-gebouw-GRAR-IM/artefacts",
-    "dummy": "15",
+    "dummy": "16",
     "disabled": false
   },
   
@@ -49,7 +49,7 @@
     "filename": "config/gebouw-grar-im.json",
     "navigation": {
     },
-    "dummy": "15",
+    "dummy": "16",
     "disabled": false
   }
 ]

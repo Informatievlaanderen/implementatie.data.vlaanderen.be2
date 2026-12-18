@@ -2,7 +2,7 @@
   {
     "urlref": "/doc/implementatiemodel/grar/perceel",
     "seealso": "/doc/implementatiemodel/grar/perceel/v1.0.0",
-    "dummy": "18",
+    "dummy": "16",
     "disabled": false
   },
   {
@@ -10,7 +10,7 @@
     "prefix": "grar",
     "seealso": "/doc/vocabularium/grar/perceel/v1.0.0",
     "type": "voc",
-    "dummy": "18",
+    "dummy": "16",
     "disabled": false
   },
   {
@@ -18,7 +18,7 @@
     "prefix": "grar",
     "seealso": "/doc/vocabularium/grar/perceel/v1.0.0",
     "type": "voc",
-    "dummy": "18",
+    "dummy": "16",
     "disabled": false
   },
   
@@ -41,7 +41,7 @@
     },
     "bundle": false,
     "bundleDirectory": "/resources/OSLO-Perceel-GRAR-IM/artefacts",
-    "dummy": "18",
+    "dummy": "16",
     "disabled": false
   },
   
@@ -54,7 +54,7 @@
     "filename": "config/perceel-grar-im.json",
     "navigation": {
     },
-    "dummy": "18",
+    "dummy": "16",
     "disabled": false
   }
 ]
