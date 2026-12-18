@@ -1,0 +1,60 @@
+[
+  {
+    "urlref": "/doc/implementatiemodel/grar/perceel",
+    "seealso": "/doc/implementatiemodel/grar/perceel/v1.0.0",
+    "dummy": "18",
+    "disabled": false
+  },
+  {
+    "urlref": "/ns/grar/perceel",
+    "prefix": "grar",
+    "seealso": "/doc/vocabularium/grar/perceel/v1.0.0",
+    "type": "voc",
+    "dummy": "18",
+    "disabled": false
+  },
+  {
+    "urlref": "/doc/vocabularium/grar/perceel",
+    "prefix": "grar",
+    "seealso": "/doc/vocabularium/grar/perceel/v1.0.0",
+    "type": "voc",
+    "dummy": "18",
+    "disabled": false
+  },
+  
+  {
+    "urlref": "/doc/implementatiemodel/grar/perceel/v1.0.0",
+    "repository": "https://github.com/informatievlaanderen/OSLOthema-perceel",
+    "branchtag": "GRARV3APIs",
+    "name": "perceel-im",
+    "filename": "config/perceel-grar-im.json",
+    "swaggergenerator": {
+      "parameters": "--title 'GRAR Perceel REST' --description 'GRAR OSLO-conforme REST API voor percelen' --versionAPI 3.0.0 --language nl"
+    },
+    "contextgenerator": {
+      "parameters": "--scopedContext true --enablePolymorphism false"
+    },
+    "jsonldvalidation": {
+      "parameters": "--labelWhitelist https://raw.githubusercontent.com/Informatievlaanderen/OSLOthema-perceel/refs/heads/master/labelWhitelist.json"
+    },
+    "navigation": {
+    },
+    "bundle": false,
+    "bundleDirectory": "/resources/OSLO-Perceel-GRAR-IM/artefacts",
+    "dummy": "18",
+    "disabled": false
+  },
+  
+
+  {
+    "urlref": "/doc/vocabularium/grar/perceel/v1.0.0",
+    "repository": "https://github.com/informatievlaanderen/OSLOthema-perceel",
+    "branchtag": "GRARV3APIs",
+    "name": "perceel-im-voc",
+    "filename": "config/perceel-grar-im.json",
+    "navigation": {
+    },
+    "dummy": "18",
+    "disabled": false
+  }
+]
