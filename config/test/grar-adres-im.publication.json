@@ -8,7 +8,7 @@
   {
     "urlref": "/doc/implementatiemodel/grar/adres/v1.0.0",
     "repository": "https://github.com/informatievlaanderen/oslothema-gebouwEnAdres",
-    "branchtag": "GRARV3APIs",
+    "branchtag": "GRARV3APIs1",
     "name": "adres-im",
     "filename": "config/adres-grar-im.json",
     "swaggergenerator": {
@@ -48,7 +48,7 @@
   {
     "urlref": "/doc/vocabularium/grar/adres/v1.0.0",
     "repository": "https://github.com/informatievlaanderen/oslothema-gebouwEnAdres",
-    "branchtag": "GRARV3APIs",
+    "branchtag": "GRARV3APIs1",
     "name": "adres-im-voc",
     "filename": "config/adres-grar-im.json",
     "navigation": {
