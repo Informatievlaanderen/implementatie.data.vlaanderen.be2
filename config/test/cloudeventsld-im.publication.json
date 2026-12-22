@@ -1,15 +1,15 @@
 [
   {
     "urlref": "/doc/implementatiemodel/cloudeventsld",
-    "seealso": "/doc/implementatiemodel/cloudeventsld/v0.1.0",
+    "seealso": "/doc/implementatiemodel/cloudeventsld/v0.2.0",
     "type": "ap",
-    "dummy": "018",
+    "dummy": "019",
     "disabled": false
   },
   {
     "urlref": "/doc/implementatiemodel/cloudeventsld/v0.1.0",
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-basisregisters-changefeeds/",
-    "branchtag": "main",
+    "branchtag": "v0.1.0",
     "name": "cloudeventsld",
     "filename": "config/cloudeventsld-im.json",
     "contextgenerator": {
@@ -19,7 +19,23 @@
     },
     "bundle": true,
     "bundleDirectory": "/resources/OSLO-CloudEventsLD-IM/artefacts",
-    "dummy": "018",
+    "dummy": "020",
+    "disabled": false
+  },
+  {
+    "urlref": "/doc/implementatiemodel/cloudeventsld/v0.2.0",
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-basisregisters-changefeeds/",
+    "branchtag": "6a2fa8aa40eac0fdb3eb5aac6036feafb43a2b00",
+    "name": "cloudeventsld",
+    "filename": "config/cloudeventsld-im.json",
+    "contextgenerator": {
+      "parameters": "--scopedContext true --enablePolymorphism false"
+    },
+    "navigation": {
+    },
+    "bundle": true,
+    "bundleDirectory": "/resources/OSLO-CloudEventsLD-IM/artefacts",
+    "dummy": "020",
     "disabled": false
   }
 ]
