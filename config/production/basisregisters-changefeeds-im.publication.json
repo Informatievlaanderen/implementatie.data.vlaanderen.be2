@@ -33,7 +33,7 @@
     },
     "navigation": {
     },
-    "bundle": true,
+    "bundle": false,
     "bundleDirectory": "/resources/OSLO-Basisregisters-Changefeeds-IM/artefacts",
     "dummy": "026",
     "disabled": false
