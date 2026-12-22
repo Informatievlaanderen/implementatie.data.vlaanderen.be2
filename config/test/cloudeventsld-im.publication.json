@@ -19,13 +19,13 @@
     },
     "bundle": true,
     "bundleDirectory": "/resources/OSLO-CloudEventsLD-IM/artefacts",
-    "dummy": "021",
+    "dummy": "022",
     "disabled": false
   },
   {
     "urlref": "/doc/implementatiemodel/cloudeventsld/v0.2.0",
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-basisregisters-changefeeds/",
-    "branchtag": "202b79f77c2aeb5c3bfb9af8e20cfb23fb802e63",
+    "branchtag": "774f23696f60f969f48c079b2c99795ca44a3ef2",
     "name": "cloudeventsld",
     "filename": "config/cloudeventsld-im.json",
     "contextgenerator": {
@@ -35,7 +35,7 @@
     },
     "bundle": true,
     "bundleDirectory": "/resources/OSLO-CloudEventsLD-IM/artefacts",
-    "dummy": "021",
+    "dummy": "022",
     "disabled": false
   }
 ]
