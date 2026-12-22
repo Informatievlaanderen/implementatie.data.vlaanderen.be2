@@ -1,15 +1,15 @@
 [
   {
     "urlref": "/doc/implementatiemodel/basisregisters/changefeeds",
-    "seealso": "/doc/implementatiemodel/basisregisters/changefeeds/v0.1.0",
+    "seealso": "/doc/implementatiemodel/basisregisters/changefeeds/v0.2.0",
     "type": "ap",
-    "dummy": "019",
+    "dummy": "026",
     "disabled": false
   },
   {
     "urlref": "/doc/implementatiemodel/basisregisters/changefeeds/v0.1.0",
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-basisregisters-changefeeds/",
-    "branchtag": "v0.1.0",
+    "branchtag": "main",
     "name": "basisregisters-changefeeds",
     "filename": "config/basisregisters-changefeeds-im.json",
     "contextgenerator": {
@@ -19,28 +19,51 @@
     },
     "bundle": false,
     "bundleDirectory": "/resources/OSLO-Basisregisters-Changefeeds-IM/artefacts",
-    "dummy": "019",
+    "dummy": "026",
+    "disabled": false
+  },
+  {
+    "urlref": "/doc/implementatiemodel/basisregisters/changefeeds/v0.2.0",
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-basisregisters-changefeeds/",
+    "branchtag": "v0.2.0",
+    "name": "basisregisters-changefeeds",
+    "filename": "config/basisregisters-changefeeds-im.json",
+    "contextgenerator": {
+      "parameters": "--enablePolymorphism false"
+    },
+    "navigation": {
+    },
+    "bundle": true,
+    "bundleDirectory": "/resources/OSLO-Basisregisters-Changefeeds-IM/artefacts",
+    "dummy": "026",
     "disabled": false
   },
   {
     "urlref": "/ns/basisregisters/changefeeds",
-    "seealso": "/doc/vocabularium/basisregisters/changefeeds/v0.1.0",
+    "seealso": "/doc/vocabularium/basisregisters/changefeeds/v0.2.0",
     "type": "voc",
-    "dummy": "019",
+    "dummy": "026",
     "disabled": false
   },
   {
     "urlref": "/doc/vocabularium/basisregisters/changefeeds",
-    "seealso": "/doc/vocabularium/basisregisters/changefeeds/v0.1.0",
+    "seealso": "/doc/vocabularium/basisregisters/changefeeds/v0.2.0",
     "type": "voc",
-    "dummy": "019",
+    "dummy": "026",
     "disabled": false
   },
   {
     "urlref": "/ns/basisregisters/changefeeds/v0.1.0",
     "seealso": "/doc/vocabularium/basisregisters/changefeeds/v0.1.0",
     "type": "voc",
-    "dummy": "019",
+    "dummy": "026",
+    "disabled": false
+  },
+  {
+    "urlref": "/ns/basisregisters/changefeeds/v0.2.0",
+    "seealso": "/doc/vocabularium/basisregisters/changefeeds/v0.2.0",
+    "type": "voc",
+    "dummy": "026",
     "disabled": false
   },
   {
@@ -49,8 +72,21 @@
     "branchtag": "v0.1.0",
     "name": "basisregisters-changefeeds",
     "filename": "config/basisregisters-changefeeds-voc.json",
-    "dummy": "019",
+    "dummy": "026",
     "navigation": {
+        "next": "/doc/vocabularium/basisregisters/changefeeds/v0.2.0"
+    },
+    "disabled": false
+  },
+  {
+    "urlref": "/doc/vocabularium/basisregisters/changefeeds/v0.2.0",
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-basisregisters-changefeeds/",
+    "branchtag": "v0.2.0",
+    "name": "basisregisters-changefeeds",
+    "filename": "config/basisregisters-changefeeds-voc.json",
+    "dummy": "026",
+    "navigation": {
+        "previous": "/doc/vocabularium/basisregisters/changefeeds/v0.2.0"
     },
     "disabled": false
   }
