@@ -17,7 +17,7 @@
     },
     "navigation": {
     },
-    "bundle": true,
+    "bundle": false,
     "bundleDirectory": "/resources/OSLO-CloudEventsLD-IM/artefacts",
     "dummy": "026",
     "disabled": false
@@ -33,7 +33,7 @@
     },
     "navigation": {
     },
-    "bundle": true,
+    "bundle": false,
     "bundleDirectory": "/resources/OSLO-CloudEventsLD-IM/artefacts",
     "dummy": "026",
     "disabled": false
